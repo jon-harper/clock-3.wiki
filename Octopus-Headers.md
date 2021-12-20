@@ -1,4 +1,4 @@
-Fan Headers
+## Fan Headers
 
 |     Label        |     ID        |     Voltage    |     Pin     |     Notes           |
 |------------------|---------------|----------------|-------------|---------------------|
@@ -11,7 +11,7 @@ Fan Headers
 |     `FAN6`       |     `FC2`     |     12V        |     GND     | Chamber filtration  |
 |     `FAN7`       |     `LGT`     |     12V        |     GND     | Lights        |
 
-Limit Switch Headers
+## Limit Switch Headers
 
 |     Label    |     ID     |     Pin       |
 |--------------|------------|---------------|
@@ -23,3 +23,13 @@ Limit Switch Headers
 |    `STOP5`   |            |     `PG13`    |
 |    `STOP6`   |            |     `PG14`    |
 |    `STOP7`   |            |     `PG16`    |
+
+## Thermistor Headers
+
+|    Label    |    ID    |     Pin    |
+|-------------|----------|------------|
+|    TB       |    TB    |     PF3    |
+|    T0       |    TH    |     PF4    |
+|    T1       |    TC    |     PF5    |
+|    T2       |    TE    |     PF6    |
+|    T3       |    N/A   |     PF7    |
