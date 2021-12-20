@@ -4,9 +4,10 @@ Fan Headers
 |------------------|---------------|----------------|-------------|---------------------|
 |     `FAN0`       |     `FH2`     |     24V        |     `PA8`   | Part cooling        |
 |     `FAN1`       |     `FH1`     |     24V        |     `PE5`   | Hotend fan          |
-|     `FAN2`       |     `FE1`     |     12V        |     `PD12`  | Stepper/intake fans |
-|     `FAN3`       |     `FE2`     |     12V        |     `PD13`  | Exhaust fan         |
-|     `FAN4`       |     `FC1`     |     12V        |     `PD14`  | Chamber exhaust     |
+|     `FAN2`       |     `FE1`     |     12V        |     `PD12`  | Stepper fan         |
+|     `FAN3`       |     `FE2`     |     12V        |     `PD13`  | Intake fan          |
+|     `FAN4`       |     `FE3`     |     12V        |     `PD14`  | Exhaust fan         |
+|     `FAN5`       |     `FC1`     |     12V        |     `PD14`  | Chamber exhaust     |
 |     `FAN6`       |     `FC2`     |     12V        |     GND     | Chamber filtration  |
 |     `FAN7`       |     `LGT`     |     12V        |     GND     | Lights        |
 
