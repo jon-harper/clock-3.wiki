@@ -2,13 +2,13 @@ Fan Headers
 
 |     Label        |     ID        |     Voltage    |     Pin     |     Notes     |
 |------------------|---------------|----------------|-------------|---------------|
-|     `FAN0`       |     `FH2`     |     24V        |     `PA8`   | Part cooling  |
-|     `FAN1`       |     `FE2`     |     12V        |     `PE5`   |               |
-|     `FAN2`       |     `FC1`     |     12V        |     `PD12`  |               |
-|     `FAN3`       |     `FC2`     |     12V        |     `PD13`  |               |
-|     `FAN4`       |     `SP901E`  |     12V        |     `PD14`  | Lights        |
+|     `FAN0`       |     `FE1`     |     12V        |     `PA8`   |               |
+|     `FAN1`       |     `FH2`     |     24V        |     `PE5`   | Part cooling  |
+|     `FAN2`       |     `FE2`     |     12V        |     `PD12`  |               |
+|     `FAN3`       |     `FC1`     |     12V        |     `PD13`  |               |
+|     `FAN4`       |     `FC2`     |     12V        |     `PD14`  |               |
 |     `FAN6`       |     `FH1`     |     24V        |     GND     |               |
-|     `FAN7`       |     `FE1`     |     12V        |     GND     |               |
+|     `FAN7`       |     `FP901E`  |     12V        |     GND     | Lights        |
 
 Limit Switch Headers
 
