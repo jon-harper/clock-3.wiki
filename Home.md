@@ -1,1 +1,2 @@
-Welcome to the clock-3 wiki!
+Welcome to the Clock 3 wiki! Right now there is not much here as the prototype is still under development.
+ Documentation efforts begin in earnest January 2022 after a full Bill of Materials is available.
