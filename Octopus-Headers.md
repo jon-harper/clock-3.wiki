@@ -56,7 +56,7 @@ Note: `LGT` only uses the data pin.
 
 [Driver header example](../blob/main/Media/Headers/steppers.jpg)
 
-## Heater labels
+## Heater Headers
 
 |    Label    |    ID      |     Pin      |
 |-------------|------------|--------------|
