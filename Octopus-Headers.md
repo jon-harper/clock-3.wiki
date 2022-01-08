@@ -2,14 +2,16 @@
 
 |     Label        |     ID        |     Voltage    |     Pin     |     Notes           |
 |------------------|---------------|----------------|-------------|---------------------|
-|     `FAN0`       |     `FH2`     |     24V        |     `PA8`   | Part cooling        |
-|     `FAN1`       |     `FH1`     |     24V        |     `PE5`   | Hotend fan          |
-|     `FAN2`       |     `FE1`     |     12V        |     `PD12`  | Stepper fan         |
-|     `FAN3`       |     `FE2`     |     12V        |     `PD13`  | Intake fan          |
-|     `FAN4`       |     `FE3`     |     12V        |     `PD14`  | Exhaust fan         |
-|     `FAN5`       |     `FC1`     |     12V        |     `PD14`  | Chamber exhaust     |
-|     `FAN6`       |     `FC2`     |     12V        |     GND     | Chamber filtration  |
-|     `FAN7`       |     `LGT`     |     12V        |     GND     | Lights        |
+|     `FAN0`       |     `FH1`     |     24V        |     `PA8`   | Hotend fan          |
+|     `FAN1`       |     `FH2`     |     24V        |     `PE5`   | Part cooling fan    |
+|     `FAN2`       |     `FE2`     |     12V        |     `PD12`  | Exhaust fan         |
+|     `FAN3`       |     `FE3`     |     12V        |     `PD13`  | Intake fan 2        |
+|     `FAN4`       |     `FE4`     |     12V        |     `PD14`  | Stepper driver fan  |
+|     `FAN5`       |     `LGT`     |     12V        |     `PD14`  | Lights              |
+|     `FAN6`       |     `FE1`     |     12V        |     GND     | Intake Fan 1        |
+|     `FAN7`       |     `LGT`     |     12V        |     GND     | Lights              |
+
+Note: Lights currently use two headers. This may change to one header two 24awg pairs or a 24awg and a 26awg pair breaking out to two headers.
 
 ## Limit Switch Headers
 
@@ -19,10 +21,12 @@
 |    `STOP1`   |    `SY`    |     `PG9`     |
 |    `STOP2`   |    `SZ1`   |     `PG10`    |
 |    `STOP3`   |    `SZ2`   |     `PG11`    |
-|    `STOP4`   |            |     `PG12`    |
+|    `STOP4`   |    `LGT`   |     `PG12`    |
 |    `STOP5`   |            |     `PG13`    |
 |    `STOP6`   |            |     `PG14`    |
 |    `STOP7`   |            |     `PG16`    |
+
+Note: `LGT` only uses the data pin.
 
 ## Thermistor Headers
 
@@ -33,3 +37,26 @@
 |    `T1`     |    `TC`    |     `PF5`    |
 |    `T2`     |    `TE`    |     `PF6`    |
 |    `T3`     |    `N/A`   |     `PF7`    |
+
+## Stepper Driver Headers
+
+|    Label    |    ID      | Stepper Name |
+|-------------|------------|--------------|
+|   `MOT0`    |   `MA`     | Alpha (left) |
+|   `MOT1`    |   `MB`     | Beta (right) |
+|   `MOT2-1`  |   `MZ1`    | Z1 (left)    |
+|   `MOT2-2`  |   `N/A`    | (Unused)     |
+|   `MOT3`    |   `MZ2`    | Z2 (right)   |
+|   `MOT4`    |   `ME`     | Extruder     |
+|   `MOT5`    |   `N/A`    | (Unused)     |
+|   `MOT6`    |   `N/A`    | (Unused)     |
+|   `MOT7`    |   `N/A`    | (Unused)     |
+
+## Heater labels
+
+|    Label    |    ID      |     Pin      |
+|-------------|------------|--------------|
+|    `HE0`    |    `HE`    |     `PA2`    |
+|    `HE1`    |    `FC1`   |     `PA3`    |
+|    `HE2`    |    `FC2`   |     `PB10`   |
+|    `HE3`    |    `N/A`   |     `PB11`   |
