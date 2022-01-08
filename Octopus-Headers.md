@@ -13,6 +13,8 @@
 
 Note: Lights currently use two headers. This may change to one header two 24awg pairs or a 24awg and a 26awg pair breaking out to two headers.
 
+[Fan jumpers example](../../blob/main/Media/Headers/fan_jumpers.jpg)
+
 ## Limit Switch Headers
 
 |     Label    |     ID     |     Pin       |
@@ -52,6 +54,8 @@ Note: `LGT` only uses the data pin.
 |   `MOT6`    |   `N/A`    | (Unused)     |
 |   `MOT7`    |   `N/A`    | (Unused)     |
 
+[Driver header example](../../blob/main/Media/Headers/steppers.jpg)
+
 ## Heater labels
 
 |    Label    |    ID      |     Pin      |
@@ -60,3 +64,5 @@ Note: `LGT` only uses the data pin.
 |    `HE1`    |    `FC1`   |     `PA3`    |
 |    `HE2`    |    `FC2`   |     `PB10`   |
 |    `HE3`    |    `N/A`   |     `PB11`   |
+
+[Heater headers example](../../blob/main/Media/Headers/heaters.jpg)
